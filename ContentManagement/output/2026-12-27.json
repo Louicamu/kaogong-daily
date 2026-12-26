@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T02:49:33.366274",
+  "engine": "rules",
+  "politicalTheories": [
+    {
+      "questionId": "pt_2026-12-27_00",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "高质量发展贡献更强劲的物流力量。",
+        "B": "高速增长贡献更强劲的物流力量。",
+        "C": "与上述观点相反的表述：高质量发展贡献更强劲的物流力量。...并非必要。",
+        "D": "与上述观点相反的表述：高质量发展贡献更强劲的物流力量。...并非必要。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "高质量发展"
+      ],
+      "source": "人民日报",
+      "date": "2026-12-27"
+    },
+    {
+      "questionId": "pt_2026-12-27_01",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "改革开放是决定当代中国命运的关键一招。",
+        "B": "改革开放只是经济领域的短期政策。",
+        "C": "改革开放主要依靠外部力量推动。",
+        "D": "改革开放已不再适应当前发展阶段。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "改革开放"
+      ],
+      "source": "人民日报",
+      "date": "2026-12-27"
+    }
+  ],
+  "dailyWords": [
+    {
+      "word": "行稳致远",
+      "pinyin": "xíng wěn zhì yuǎn",
+      "definition": "稳步前进才能到达远方",
+      "examContext": "经济政策常用表述",
+      "commonMistakes": "'致'不可写作'至'",
+      "category": "经济类",
+      "sourceSentence": "利益方各得其所，家政业“员工制”才能行稳致远。",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2026-12-26",
+      "isHighFreq": true
+    },
+    {
+      "word": "赋能",
+      "pinyin": "fù néng",
+      "definition": "赋予能力或能量",
+      "examContext": "数字经济热词",
+      "commonMistakes": "不可滥用",
+      "category": "经济类",
+      "sourceSentence": "如此之快的速度，见证城乡市场双向畅通、科技赋能持续提效、制造业与服务业深度融合，成为我国经济发展基础稳、韧性强、后劲足的突出综合优势的有力注脚。",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2026-12-26",
+      "isHighFreq": true
+    },
+    {
+      "word": "行稳致远",
+      "pinyin": "xíng wěn zhì yuǎn",
+      "definition": "稳步前进才能到达远方",
+      "examContext": "经济政策常用表述",
+      "commonMistakes": "'致'不可写作'至'",
+      "category": "经济类",
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2026-12-26",
+      "isHighFreq": true
+    },
+    {
+      "word": "新质生产力",
+      "pinyin": "xīn zhì shēng chǎn lì",
+      "definition": "以科技创新为主导的先进生产力",
+      "examContext": "经济板块必考概念",
+      "commonMistakes": "不可简单等同高科技产业",
+      "category": "经济类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2026-12-26"
+    },
+    {
+      "word": "守正创新",
+      "pinyin": "shǒu zhèng chuàng xīn",
+      "definition": "坚持正道又勇于创新",
+      "examContext": "二十大关键词",
+      "commonMistakes": "需理解'正'与'新'的辩证关系",
+      "category": "文化类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2026-12-26"
+    },
+    {
+      "word": "赋能",
+      "pinyin": "fù néng",
+      "definition": "赋予能力或能量",
+      "examContext": "数字经济热词",
+      "commonMistakes": "不可滥用",
+      "category": "经济类",
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2026-12-26",
+      "isHighFreq": true
+    },
+    {
+      "word": "闭环",
+      "pinyin": "bì huán",
+      "definition": "管理流程形成完整回路",
+      "examContext": "社会治理常用",
+      "commonMistakes": "注意搭配",
+      "category": "社会类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2026-12-26"
+    },
+    {
+      "word": "对标",
+      "pinyin": "duì biāo",
+      "definition": "对照标准进行比较改进",
+      "examContext": "经济改革常用",
+      "commonMistakes": "与'对比'区分",
+      "category": "经济类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2026-12-26"
+    },
+    {
+      "word": "牛鼻子",
+      "pinyin": "niú bí zi",
+      "definition": "比喻事物的关键或主要矛盾",
+      "examContext": "改革话题常用比喻",
+      "commonMistakes": "非正式书面语慎用",
+      "category": "政治类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2026-12-26"
+    },
+    {
+      "word": "硬骨头",
+      "pinyin": "yìng gǔ tou",
+      "definition": "比喻艰巨的任务或顽固的问题",
+      "examContext": "改革攻坚常用",
+      "commonMistakes": "搭配注意",
+      "category": "政治类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2026-12-26"
+    },
+    {
+      "word": "人民锐评",
+      "pinyin": "",
+      "definition": "文中出现8次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 对中国经济发展的信心从何而来（经济形… 2 人民锐评：心疼骑手而不点外卖，有错吗？ 3 人民锐评：苛刻管理并不能提高企业效率 4 持续筑牢发展基础，推动农业农村现代化… 5 做好投资工作的“加减乘除” 6 继续把稳中美关系这艘大船的航",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2026-12-26",
+      "category": "综合",
+      "isHighFreq": false
+    },
+    {
+      "word": "员工制",
+      "pinyin": "",
+      "definition": "文中出现8次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "（执笔：程诚）\n1 对中国经济发展的信心从何而来（经济形… 2 人民锐评：心疼骑手而不点外卖，有错吗？ 3 人民锐评：苛刻管理并不能提高企业效率 4 持续筑牢发展基础，推动农业农村现代化… 5 做好投资工作的“加减乘除” 6 涵养克制使用A",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2026-12-26",
+      "category": "综合",
+      "isHighFreq": false
+    },
+    {
+      "word": "违法和不",
+      "pinyin": "",
+      "definition": "文中出现6次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 对中国经济发展的信心从何而来（经济形… 2 人民锐评：心疼骑手而不点外卖，有错吗？ 3 人民锐评：苛刻管理并不能提高企业效率 4 持续筑牢发展基础，推动农业农村现代化… 5 做好投资工作的“加减乘除” 6 继续把稳中美关系这艘大船的航",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2026-12-26",
+      "category": "综合",
+      "isHighFreq": false
+    },
+    {
+      "word": "良信息举",
+      "pinyin": "",
+      "definition": "文中出现6次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 对中国经济发展的信心从何而来（经济形… 2 人民锐评：心疼骑手而不点外卖，有错吗？ 3 人民锐评：苛刻管理并不能提高企业效率 4 持续筑牢发展基础，推动农业农村现代化… 5 做好投资工作的“加减乘除” 6 继续把稳中美关系这艘大船的航",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2026-12-26",
+      "category": "综合",
+      "isHighFreq": false
+    },
+    {
+      "word": "报电话",
+      "pinyin": "",
+      "definition": "文中出现6次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 对中国经济发展的信心从何而来（经济形… 2 人民锐评：心疼骑手而不点外卖，有错吗？ 3 人民锐评：苛刻管理并不能提高企业效率 4 持续筑牢发展基础，推动农业农村现代化… 5 做好投资工作的“加减乘除” 6 继续把稳中美关系这艘大船的航",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2026-12-26",
+      "category": "综合",
+      "isHighFreq": false
+    }
+  ],
+  "essayPassage": {
+    "title": "壹时评：2000亿件！快递业务量何以创新高",
+    "source": "人民日报",
+    "sourcePublishDate": "2026-12-26",
+    "originalExcerpt": "壹时评：2000亿件！快递业务量何以创新高--观点--人民网\n2026年12月25日08:45 | 来源： 人民网-观点频道 222\n快递业务量，向来是观察中国经济的“晴雨表”，衡量内需活力、照见产业升级、折射治理效能。\n截至12月21日，今年我国快递业务量已突破2000亿件，创历史新高。这个数据，不只表明消费者的购物车有多充实，更能折射经济循环有多畅、产业中枢有多强、发展成色有多新。\n一年2000亿件快递，意味着日均超5.6亿件包裹在广袤的中国大地上高速流转，年人均快递量超过145件。奔腾的快递物流，根基深植于全国统一大市场与超大规模人口基数的土壤。从田间地头飞向城市餐桌的生鲜果蔬，到车间工厂直达千家万户的智能新品，快递网络的毛细血管越织越密，助力内需潜力加快释放，让消费对经济的拉动作用更为显著。\n2000亿件快递，勾勒出协调发展的成色。在四川眉山正山口村，快递站点日均柑橘揽收量由五年前的1000斤增至当前的3000斤以上；在甘肃天水，花牛苹果快递旺季日均出货3万单，有力促进乡村产业振兴。“包邮区”西进，快递进村提速，助城乡、区域协调发展的宏阔图景落地成真。这张覆盖城乡、连接内外的全球最大规模寄递物流网络，加快了商品要素自由流动，为全国统一大市场建设和协调发展提供坚实支撑。\n2000亿件快递，不只是快递物流行业辛勤付出的见证，也生动映射了经济向新向优向好的坚实步履。产业链高度集聚、上下游紧密协同、响应速度指数级提升，为什么中国制造可以用效率形成竞争优势？除了技术创新、产品创新，快递升级推动的流程创新、物流降本同样是重要因素。\n在广东东莞，快递公司为手机厂商打造“统仓统配”嵌入式供应链，产品周转期缩短46.7%，库存周转效率提升近一倍。在安徽芜湖，快递公司为汽车企业提供的服务贯穿入厂物流、整车物流到售后全流程，以精准服务夯实要素保障。快递跳出单纯运输派送，深度嵌入制造业供应",
+    "sections": [
+      {
+        "type": "vocabulary",
+        "title": "词汇积累",
+        "items": []
+      },
+      {
+        "type": "argument",
+        "title": "论点积累",
+        "items": [
+          {
+            "pointTitle": "年12月25日08:45 | 来源： 人",
+            "pointContent": "年12月25日08:45 | 来源： 人民网-观点频道 222\n快递业务量，向来是观察中国经济的“晴雨表”，衡量内需活力、照见产业升级、折射治理效能。",
+            "usageGuide": "可用于申论论述"
+          },
+          {
+            "pointTitle": "\n2000亿件快递，不只是快递物流行业辛",
+            "pointContent": "\n2000亿件快递，不只是快递物流行业辛勤付出的见证，也生动映射了经济向新向优向好的坚实步履。",
+            "usageGuide": "可用于申论论述"
+          },
+          {
+            "pointTitle": "\n快递业务量的上扬曲线，不是“堆量”的结",
+            "pointContent": "\n快递业务量的上扬曲线，不是“堆量”的结果，而是“质变”的必然。",
+            "usageGuide": "可用于申论论述"
+          }
+        ]
+      },
+      {
+        "type": "evidence",
+        "title": "论据积累",
+        "items": [
+          {
+            "evidenceType": "data",
+            "content": "2026年12月25日08:45 | 来源： 人民网-观点频道 222\n快递业务量，向来是观察中国经济的“晴雨表”，衡量内需活力、照见产业升级、折射治理效能。",
+            "source": "人民日报"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "时政"
+    ],
+    "readingTimeMinutes": 8
+  }
+}
