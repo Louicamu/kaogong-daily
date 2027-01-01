@@ -1,0 +1,356 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T03:37:34.523363",
+  "engine": "rules",
+  "politicalTheories": [
+    {
+      "questionId": "pt_2027-01-02_00",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "强调编辑、审稿人不能交由AI替代人类最终决策。",
+        "B": "与上述观点相反的表述：强调编辑、审稿人不能交由AI替代人类最终...并非必要。",
+        "C": "与上述观点相反的表述：强调编辑、审稿人不能交由AI替代人类最终...并非必要。",
+        "D": "与上述观点相反的表述：强调编辑、审稿人不能交由AI替代人类最终...并非必要。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "时政"
+      ],
+      "source": "人民日报",
+      "date": "2027-01-02"
+    },
+    {
+      "questionId": "pt_2027-01-02_01",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "高质量发展贡献更强劲的物流力量。",
+        "B": "高速增长贡献更强劲的物流力量。",
+        "C": "与上述观点相反的表述：高质量发展贡献更强劲的物流力量。...并非必要。",
+        "D": "与上述观点相反的表述：高质量发展贡献更强劲的物流力量。...并非必要。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "高质量发展"
+      ],
+      "source": "人民日报",
+      "date": "2027-01-02"
+    },
+    {
+      "questionId": "pt_2027-01-02_02",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "中国式现代化的决定》提出：“以实绩实效和人民群众满意度检验改革。",
+        "B": "与上述观点相反的表述：中国式现代化的决定》提出：“以实绩实效和...并非必要。",
+        "C": "与上述观点相反的表述：中国式现代化的决定》提出：“以实绩实效和...并非必要。",
+        "D": "与上述观点相反的表述：中国式现代化的决定》提出：“以实绩实效和...并非必要。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "中国式现代化",
+        "改革开放"
+      ],
+      "source": "人民日报",
+      "date": "2027-01-02"
+    },
+    {
+      "questionId": "pt_2027-01-02_03",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "中国式现代化的决定》提出：“丰富防治新型腐败和隐性腐败的有效办法。",
+        "B": "与上述观点相反的表述：中国式现代化的决定》提出：“丰富防治新型...并非必要。",
+        "C": "与上述观点相反的表述：中国式现代化的决定》提出：“丰富防治新型...并非必要。",
+        "D": "与上述观点相反的表述：中国式现代化的决定》提出：“丰富防治新型...并非必要。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "中国式现代化"
+      ],
+      "source": "人民日报",
+      "date": "2027-01-02"
+    },
+    {
+      "questionId": "pt_2027-01-02_04",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "高质量发展采取..\n这是深入实施改革强军战略、巩固拓展国防和军队改革成果、接续推进军队组织形态现代化的战略举措。",
+        "B": "高速增长采取..\n这是深入实施改革强军战略、巩固拓展国防和军队改革成果、接续推进军队组织形态现代化的战略举措。",
+        "C": "高质量发展采取..\n这是深入实施改革强军战略、巩固拓展国防和军队改革成果、接续停止军队组织形态现代化的战略举措。",
+        "D": "与上述观点相反的表述：高质量发展采取..\n这是深入实施改革强军...并非必要。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "改革开放",
+        "高质量发展"
+      ],
+      "source": "人民日报",
+      "date": "2027-01-02"
+    },
+    {
+      "questionId": "pt_2027-01-02_05",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "中国式现代化的决定》提出：“建立新污染物协同治理和环境风险管控体系”。",
+        "B": "与上述观点相反的表述：中国式现代化的决定》提出：“建立新污染物...并非必要。",
+        "C": "与上述观点相反的表述：中国式现代化的决定》提出：“建立新污染物...并非必要。",
+        "D": "与上述观点相反的表述：中国式现代化的决定》提出：“建立新污染物...并非必要。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "中国式现代化"
+      ],
+      "source": "人民日报",
+      "date": "2027-01-02"
+    },
+    {
+      "questionId": "pt_2027-01-02_06",
+      "questionType": "correct",
+      "question": "以下说法正确的是：",
+      "options": {
+        "A": "中国式现代化的决定》提出：“加快构建房地产发展新模式。",
+        "B": "与上述观点相反的表述：中国式现代化的决定》提出：“加快构建房地...并非必要。",
+        "C": "与上述观点相反的表述：中国式现代化的决定》提出：“加快构建房地...并非必要。",
+        "D": "与上述观点相反的表述：中国式现代化的决定》提出：“加快构建房地...并非必要。"
+      },
+      "correctAnswer": "A",
+      "analysis": "该陈述来源于原文。",
+      "tags": [
+        "中国式现代化"
+      ],
+      "source": "人民日报",
+      "date": "2027-01-02"
+    }
+  ],
+  "dailyWords": [
+    {
+      "word": "行稳致远",
+      "pinyin": "xíng wěn zhì yuǎn",
+      "definition": "稳步前进才能到达远方",
+      "examContext": "经济政策常用表述",
+      "commonMistakes": "'致'不可写作'至'",
+      "category": "经济类",
+      "sourceSentence": "\n守住底线才能行稳致远。",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2027-01-01",
+      "isHighFreq": true
+    },
+    {
+      "word": "赋能",
+      "pinyin": "fù néng",
+      "definition": "赋予能力或能量",
+      "examContext": "数字经济热词",
+      "commonMistakes": "不可滥用",
+      "category": "经济类",
+      "sourceSentence": "如此之快的速度，见证城乡市场双向畅通、科技赋能持续提效、制造业与服务业深度融合，成为我国经济发展基础稳、韧性强、后劲足的突出综合优势的有力注脚。",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2027-01-01",
+      "isHighFreq": true
+    },
+    {
+      "word": "行稳致远",
+      "pinyin": "xíng wěn zhì yuǎn",
+      "definition": "稳步前进才能到达远方",
+      "examContext": "经济政策常用表述",
+      "commonMistakes": "'致'不可写作'至'",
+      "category": "经济类",
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2027-01-01",
+      "isHighFreq": true
+    },
+    {
+      "word": "新质生产力",
+      "pinyin": "xīn zhì shēng chǎn lì",
+      "definition": "以科技创新为主导的先进生产力",
+      "examContext": "经济板块必考概念",
+      "commonMistakes": "不可简单等同高科技产业",
+      "category": "经济类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2027-01-01"
+    },
+    {
+      "word": "守正创新",
+      "pinyin": "shǒu zhèng chuàng xīn",
+      "definition": "坚持正道又勇于创新",
+      "examContext": "二十大关键词",
+      "commonMistakes": "需理解'正'与'新'的辩证关系",
+      "category": "文化类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2027-01-01"
+    },
+    {
+      "word": "赋能",
+      "pinyin": "fù néng",
+      "definition": "赋予能力或能量",
+      "examContext": "数字经济热词",
+      "commonMistakes": "不可滥用",
+      "category": "经济类",
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2027-01-01",
+      "isHighFreq": true
+    },
+    {
+      "word": "闭环",
+      "pinyin": "bì huán",
+      "definition": "管理流程形成完整回路",
+      "examContext": "社会治理常用",
+      "commonMistakes": "注意搭配",
+      "category": "社会类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2027-01-01"
+    },
+    {
+      "word": "对标",
+      "pinyin": "duì biāo",
+      "definition": "对照标准进行比较改进",
+      "examContext": "经济改革常用",
+      "commonMistakes": "与'对比'区分",
+      "category": "经济类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2027-01-01"
+    },
+    {
+      "word": "牛鼻子",
+      "pinyin": "niú bí zi",
+      "definition": "比喻事物的关键或主要矛盾",
+      "examContext": "改革话题常用比喻",
+      "commonMistakes": "非正式书面语慎用",
+      "category": "政治类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2027-01-01"
+    },
+    {
+      "word": "硬骨头",
+      "pinyin": "yìng gǔ tou",
+      "definition": "比喻艰巨的任务或顽固的问题",
+      "examContext": "改革攻坚常用",
+      "commonMistakes": "搭配注意",
+      "category": "政治类",
+      "isHighFreq": true,
+      "sourceSentence": "复习词汇，今日文章中未出现",
+      "sourceArticle": "考公词库",
+      "sourceDate": "2027-01-01"
+    },
+    {
+      "word": "人民锐评",
+      "pinyin": "",
+      "definition": "文中出现8次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 斩断恶意差评的“黑手”（人民时评） 2 “把潜力变为势能”（人民论坛） 3 中国经济关键词：创新驱动、绿色转型（… 4 稳实力，中国贡献给世界的公共产品（和… 5 人民锐评：别被年龄焦虑翻炒夺走注意力 6 学好用好《习近平文化文选》 ",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2027-01-01",
+      "category": "综合",
+      "isHighFreq": false
+    },
+    {
+      "word": "违法和不",
+      "pinyin": "",
+      "definition": "文中出现6次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 斩断恶意差评的“黑手”（人民时评） 2 “把潜力变为势能”（人民论坛） 3 中国经济关键词：创新驱动、绿色转型（… 4 稳实力，中国贡献给世界的公共产品（和… 5 人民锐评：别被年龄焦虑翻炒夺走注意力 6 学好用好《习近平文化文选》 ",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2027-01-01",
+      "category": "综合",
+      "isHighFreq": false
+    },
+    {
+      "word": "良信息举",
+      "pinyin": "",
+      "definition": "文中出现6次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 斩断恶意差评的“黑手”（人民时评） 2 “把潜力变为势能”（人民论坛） 3 中国经济关键词：创新驱动、绿色转型（… 4 稳实力，中国贡献给世界的公共产品（和… 5 人民锐评：别被年龄焦虑翻炒夺走注意力 6 学好用好《习近平文化文选》 ",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2027-01-01",
+      "category": "综合",
+      "isHighFreq": false
+    },
+    {
+      "word": "报电话",
+      "pinyin": "",
+      "definition": "文中出现6次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 斩断恶意差评的“黑手”（人民时评） 2 “把潜力变为势能”（人民论坛） 3 中国经济关键词：创新驱动、绿色转型（… 4 稳实力，中国贡献给世界的公共产品（和… 5 人民锐评：别被年龄焦虑翻炒夺走注意力 6 学好用好《习近平文化文选》 ",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2027-01-01",
+      "category": "综合",
+      "isHighFreq": false
+    },
+    {
+      "word": "举报邮箱",
+      "pinyin": "",
+      "definition": "文中出现6次",
+      "examContext": "来源于当日文章，预测可能成为考点",
+      "commonMistakes": "",
+      "sourceSentence": "\n1 斩断恶意差评的“黑手”（人民时评） 2 “把潜力变为势能”（人民论坛） 3 中国经济关键词：创新驱动、绿色转型（… 4 稳实力，中国贡献给世界的公共产品（和… 5 人民锐评：别被年龄焦虑翻炒夺走注意力 6 学好用好《习近平文化文选》 ",
+      "sourceArticle": "人民日报",
+      "sourceDate": "2027-01-01",
+      "category": "综合",
+      "isHighFreq": false
+    }
+  ],
+  "essayPassage": {
+    "title": "“AI+学术”如何趋利避害",
+    "source": "人民日报",
+    "sourcePublishDate": "2027-01-01",
+    "originalExcerpt": "2026年12月30日06:08 | 来源： 人民网－人民日报 222\n【现象】当前，AI（人工智能）加速渗入千行百业的“毛细血管”。比如，AIGC（人工智能生成内容）对学术出版的影响，可能超出此前一些人的预估。不久前，中国科学技术信息研究所发布的《学术出版中AIGC使用边界指南4.0》，明确禁止用AI模拟专家访谈生成观点性调研结论，强调编辑、审稿人不能交由AI替代人类最终决策。AI进入学术科研领域，不只带来效率提升，更把诚信底线、责任归属与治理边界等问题一并推到台前。\n对很多科研人员来说，AI是一位良师益友，既能为自己的研究提供灵感和方向启发，还能有效节省时间精力、减少重复劳动。在“拉平差距”、帮助提升科研生产力等方面，AI同样可圈可点。\n不过，一些问题也随之浮现。如果时间倒退两三年，可能很多人想不到AI也会带来如此多“麻烦”。\n且不说“AI幻觉”、胡编乱造给学术研究埋下的“雷”，单降低“AI率”这一项就让不少人头大。越来越多高校将AIGC检测纳入论文审核，但问题在于，查“AI率”充满不确定性，和开盲盒无异：同一篇文章用不同AI工具检测，结果可能大相径庭。对一些研究者来说，为了“AI率”达标付出的检测费用、额外修改精力等成本，可能超过AI辅助带来的便利。\n于期刊编辑，亦是有喜有忧。明显抄袭的稿件少了，但使用AI生成或改写的文章多了，而编辑识别AI伪造研究、曲解文献的难度丝毫不比鉴别抄袭的难度低。AI工具大幅缩短论文生产周期，显著降低宽泛综述、浅层文献计量研究的门槛，这些对期刊编辑而言可能意味着成倍增长的投稿量、工作量。\n当AI全面渗透进检索、分析、写作、审稿、编辑等各环节，“AI+学术”既带来实实在在的便利，也在一些方面造成真真切切的烦恼。几家欢喜几家愁，是技术双刃剑的直观体现，也在提醒：“发展智能经济新形态，完善人工智能治理体系”，还有很长的路要走。\n守住底线才能行稳致",
+    "sections": [
+      {
+        "type": "vocabulary",
+        "title": "词汇积累",
+        "items": []
+      },
+      {
+        "type": "argument",
+        "title": "论点积累",
+        "items": [
+          {
+            "pointTitle": "如何趋利避害，确保技术为人所用、为人服务",
+            "pointContent": "如何趋利避害，确保技术为人所用、为人服务，话题常说常新，其张力所在，一定意义上也是技术乃至社会向前发展的动力所在。",
+            "usageGuide": "可用于申论论述"
+          }
+        ]
+      },
+      {
+        "type": "evidence",
+        "title": "论据积累",
+        "items": [
+          {
+            "evidenceType": "data",
+            "content": "2026年12月30日06:08 | 来源： 人民网－人民日报 222\n【现象】当前，AI（人工智能）加速渗入千行百业的“毛细血管”。",
+            "source": "人民日报"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "时政"
+    ],
+    "readingTimeMinutes": 8
+  }
+}
